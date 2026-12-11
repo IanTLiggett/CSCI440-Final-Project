@@ -1,0 +1,12 @@
+# C build outputs
+/c-portion/build/
+/c-portion/cbench
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+/data-analysis/dist/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
