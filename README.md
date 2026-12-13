@@ -1,6 +1,7 @@
 # CSCI440-final
 
-A full report can be found at data-analysis/analysis.ipynb
+A full report can be found at `data-analysis/analysis.ipynb`.
+References can be found at `references.txt`.
 
 ## Run the C and Rust benchmarks
 

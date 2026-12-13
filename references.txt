@@ -1,0 +1,28 @@
+Polars Python library
+https://docs.pola.rs/api/python/stable/reference/series/aggregation.html
+https://docs.pola.rs/user-guide/expressions/expression-expansion/
+https://docs.pola.rs/user-guide/expressions/aggregation/
+https://docs.pola.rs/user-guide/concepts/expressions-and-contexts/
+
+GNU compiler optimization flags
+https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html
+
+stats
+https://en.wikipedia.org/wiki/Margin_of_error
+https://matthew.wardrop.casa/formulaic/latest/guides/grammar/
+
+core shenanigans
+https://www.hp.com/gb-en/shop/tech-insights/hyper-threading
+https://hpc-wiki.info/hpc/FalseSharing
+https://arpitbhayani.me/blogs/cpu-cache-locality/
+
+https://en.wikipedia.org/wiki/Matrix_multiplication
+
+AI use:
+Used AI to help translate the C test harness I designed into Rust
+"Look at main.c as as example of how the benchmark works and help me replicate it in the Rust project in main.rs"
+
+Used AI to help connect the test harness to newly written algorithm:
+"Examine the matrix_multiplication.rs compared to the .c version. Connect .rs to the rs main benchmark setup, with it's own bash script for running the benchmark like the others, including writing to the csv file"
+
+Some sources were found through google AI results, but I'm uncertain how to find those exact results so the underlying sites are cited instead.
