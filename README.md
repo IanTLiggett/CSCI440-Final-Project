@@ -27,3 +27,9 @@ Use `[noisy] <count>` for a single run or `[noisy] <runs> <count> [<runs> <count
 (cd c-portion && ./matrix.sh 5 256 5 512 ../matrix.csv)
 (cd rust-portion && ./matrix.sh 5 256 5 512 ../matrix.csv)
 ```
+
+Use the following command to rebuild the report pdf from data-analysis/analysis.ipynb:
+
+```bash
+data-analysis/.venv/bin/python -m nbconvert   --to pdf   --no-input   --TagRemovePreprocessor.enabled=True   --TagRemovePreprocessor.remove_all_outputs_tags="['hide-table']"   data-analysis/analysis.ipynb
+```

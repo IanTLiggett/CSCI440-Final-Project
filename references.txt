@@ -19,10 +19,10 @@ https://arpitbhayani.me/blogs/cpu-cache-locality/
 https://en.wikipedia.org/wiki/Matrix_multiplication
 
 AI use:
-Used AI to help translate the C test harness I designed into Rust
+OpenAI. (2026). Codex [Large language model]
 "Look at main.c as as example of how the benchmark works and help me replicate it in the Rust project in main.rs"
 
-Used AI to help connect the test harness to newly written algorithm:
+OpenAI. (2026). Codex [Large language model]
 "Examine the matrix_multiplication.rs compared to the .c version. Connect .rs to the rs main benchmark setup, with it's own bash script for running the benchmark like the others, including writing to the csv file"
 
 Some sources were found through google AI results, but I'm uncertain how to find those exact results so the underlying sites are cited instead.
