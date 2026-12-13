@@ -5,7 +5,6 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <math.h>
-// #include <omp.h>
 #include <pthread.h>
 #include <stdbool.h>
 
@@ -26,6 +25,7 @@ struct MonteSim {
     
     double total_inside;
     pthread_mutex_t est_guard;
+    pthread_barrier_t warmup_barrier;
 };
 
 struct MonteWorkerStats {
@@ -33,6 +33,9 @@ struct MonteWorkerStats {
     int sid;
 };
 
-bool monte_estimate_pi(double *estimate, size_t estimate_count, size_t worker_count, int seed);
+/* Initialize the workers and leave them waiting until the estimate begins. */
+bool monte_sim_init(MonteSim *sim, size_t estimate_count, size_t worker_count, int seed);
+/* Run the estimate and release the initialized simulation's resources. */
+bool monte_estimate_pi(MonteSim *sim, double *estimate);
 
 #endif

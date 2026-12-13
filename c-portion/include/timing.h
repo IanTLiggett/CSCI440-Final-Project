@@ -22,7 +22,6 @@ void cpu_get_diff(CoreStats diff[], CoreStats start[], CoreStats end[], int core
 void cpu_get_percentages(CoreStatsPerc perc_stats[], CoreStats stats[], int core_count);
 void cpu_print_state(CoreStats stats[], int core_count);
 void cpu_print_state_perc(CoreStatsPerc stats[], int core_count);
-/* Append nine CSV fields per array entry to an open row. Mask bits mark empty entries. */
 void cpu_write_state_perc(FILE *csv, CoreStatsPerc stats[], int core_count, int ignore_mask);
 
 double elapsed_ns(struct timespec start, struct timespec end);

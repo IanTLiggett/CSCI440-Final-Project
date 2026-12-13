@@ -2,6 +2,9 @@
 /c-portion/build/
 /c-portion/cbench
 
+# Rust build outputs
+/rust-portion/target/
+
 # Python environments and caches
 .venv/
 __pycache__/

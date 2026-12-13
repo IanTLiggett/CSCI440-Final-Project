@@ -82,6 +82,10 @@ void cpu_write_state_perc(FILE *csv, CoreStatsPerc stats[], int core_count, int 
         }
 
         const CoreStatsPerc *core = &stats[i];
+        if (core->ticks == 0) {
+            fputs(",,,,,,,,,0", csv);
+            continue;
+        }
         fprintf(csv, ",%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%.2f,%llu",
                 core->us, core->ni, core->sy, core->id,
                 core->wa, core->hi, core->si, core->st, core->ticks);
